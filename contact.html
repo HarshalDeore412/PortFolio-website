@@ -233,7 +233,7 @@
           </p>
         </div>
 
-        <form id="contactForm" class="space-y-6">
+        <form id="contactForm" class="space-y-6" method="POST" action="https://script.google.com/macros/s/AKfycbxmPC3IQzaRnGmkVIyCDKrWM-xnTboYvtl7Dh1WqlbJCq-we6E98PtKIMkiBsrR_r6C/exec" target="contactSubmissionFrame">
 
           <div class="grid md:grid-cols-2 gap-5">
 
@@ -324,17 +324,23 @@
                       required></textarea>
           </div>
 
+          <!-- Spam-trap field: keep this empty; real visitors will not see it. -->
+          <div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;">
+            <label for="website">Leave this field empty</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
           <button type="submit"
                   class="w-full bg-accent text-black py-4 rounded-xl font-bold hover:bg-lime-300 transition">
-            Prepare My Enquiry ↗
+            Send My Enquiry ↗
           </button>
 
-          <p class="text-xs text-zinc-500 text-center leading-relaxed">
-            This form opens your default email application with your details pre-filled.
-            Your enquiry is not sent automatically.
+          <p id="formStatus" class="text-sm text-center text-zinc-400" role="status" aria-live="polite">
+            Your details will be sent securely to my enquiry spreadsheet.
           </p>
 
         </form>
+        <iframe name="contactSubmissionFrame" id="contactSubmissionFrame" title="Contact form submission" class="hidden" aria-hidden="true"></iframe>
       </div>
 
     </div>
@@ -543,32 +549,39 @@
     // Dynamic copyright year
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Contact form: prepare an email draft
-    document.getElementById('contactForm').addEventListener('submit', function(event) {
-      event.preventDefault();
+    // Submit enquiries to Google Sheets through the Apps Script web app.
+    const contactForm = document.getElementById('contactForm');
+    const contactFrame = document.getElementById('contactSubmissionFrame');
+    const formStatus = document.getElementById('formStatus');
+    const submitButton = contactForm.querySelector('button[type="submit"]');
+    let submissionPending = false;
 
-      if (!this.reportValidity()) return;
+    contactForm.addEventListener('submit', function(event) {
+      if (!this.reportValidity()) {
+        event.preventDefault();
+        return;
+      }
 
-      const data = new FormData(this);
+      submissionPending = true;
+      submitButton.disabled = true;
+      submitButton.textContent = 'Sending...';
+      submitButton.classList.add('opacity-60', 'cursor-not-allowed');
+      formStatus.textContent = 'Sending your enquiry. Please keep this page open...';
+      formStatus.className = 'text-sm text-center text-amber-300';
+    });
 
-      const subject = encodeURIComponent(
-        'New Website Project Enquiry - ' + data.get('name')
-      );
+    // The iframe avoids cross-origin response restrictions when posting to Apps Script.
+    contactFrame.addEventListener('load', function() {
+      if (!submissionPending) return;
 
-      const body = encodeURIComponent(
-        `Name: ${data.get('name')}
-Email: ${data.get('email')}
-Business: ${data.get('business') || 'Not provided'}
-Project Type: ${data.get('projectType')}
-Budget: ${data.get('budget') || 'Not specified'}
-Timeline: ${data.get('timeline') || 'Not specified'}
+      submissionPending = false;
+      submitButton.disabled = false;
+      submitButton.textContent = 'Send My Enquiry ↗';
+      submitButton.classList.remove('opacity-60', 'cursor-not-allowed');
+      contactForm.reset();
 
-Project Details:
-${data.get('message')}`
-      );
-
-      window.location.href =
-        `mailto:harshaldeore412@gmail.com?subject=${subject}&body=${body}`;
+      formStatus.textContent = 'Your enquiry has been submitted. If you do not hear back, please contact me directly by email or WhatsApp.';
+      formStatus.className = 'text-sm text-center text-lime-300';
     });
   </script>
 
