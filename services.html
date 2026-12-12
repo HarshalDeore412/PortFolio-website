@@ -1,0 +1,575 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Web Development Services | Harshal Deore</title>
+
+    <meta name="description" content="Explore custom web development services by Harshal Deore, including business websites, lead generation, e-commerce, PHP development and website maintenance.">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#09090b',
+                        panel: '#18181b',
+                        accent: '#a3e635'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-dark text-white font-sans">
+
+    <!-- NAVIGATION -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-dark/90 backdrop-blur-lg border-b border-white/10">
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <a href="index.html" class="text-xl font-extrabold tracking-tight">
+                HARSHAL<span class="text-accent">.</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm text-gray-300">
+                <a href="index.html" class="hover:text-accent transition">Home</a>
+                <a href="about.html" class="hover:text-accent transition">About</a>
+                <a href="services.html" class="text-accent">Services</a>
+                <a href="projects.html" class="hover:text-accent transition">Projects</a>
+                <a href="process.html" class="hover:text-accent transition">Process</a>
+                <a href="contact.html" class="hover:text-accent transition">Contact</a>
+            </div>
+
+            <a href="contact.html"
+               class="hidden md:inline-block bg-accent text-black px-5 py-2.5 rounded-full font-semibold text-sm hover:bg-lime-300 transition">
+                Let's Talk
+            </a>
+
+            <button id="menuBtn" class="md:hidden text-2xl" aria-label="Open navigation">
+                ☰
+            </button>
+        </nav>
+
+        <!-- MOBILE MENU -->
+        <div id="mobileMenu" class="hidden md:hidden px-6 pb-6 space-y-4 text-gray-300">
+            <a href="index.html" class="block">Home</a>
+            <a href="about.html" class="block">About</a>
+            <a href="services.html" class="block text-accent">Services</a>
+            <a href="projects.html" class="block">Projects</a>
+            <a href="process.html" class="block">Process</a>
+            <a href="contact.html" class="block">Contact</a>
+        </div>
+    </header>
+
+
+    <main class="pt-28">
+
+        <!-- HERO -->
+        <section class="px-6 py-24">
+            <div class="max-w-7xl mx-auto">
+
+                <p class="text-accent uppercase tracking-widest text-sm font-semibold">
+                    What I Offer
+                </p>
+
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mt-5 max-w-4xl">
+                    Websites built around
+                    <span class="text-accent">your business.</span>
+                </h1>
+
+                <p class="text-gray-400 text-lg leading-relaxed mt-7 max-w-2xl">
+                    Your website should do more than simply exist online.
+                    It should communicate your value, build customer trust
+                    and help your business grow.
+                </p>
+
+                <a href="contact.html"
+                   class="inline-block mt-9 bg-accent text-black px-7 py-4 rounded-full font-bold hover:bg-lime-300 transition">
+                    Discuss Your Project ↗
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- SERVICES GRID -->
+        <section class="px-6 py-24 bg-[#111113]">
+            <div class="max-w-7xl mx-auto">
+
+                <div class="max-w-2xl mb-14">
+                    <p class="text-accent uppercase tracking-widest text-sm font-semibold">
+                        My Services
+                    </p>
+
+                    <h2 class="text-4xl md:text-5xl font-bold mt-4">
+                        How I can help your business.
+                    </h2>
+
+                    <p class="text-gray-400 mt-5 leading-relaxed">
+                        I offer website solutions for startups, small businesses,
+                        consultants, professionals and growing companies.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <!-- SERVICE 1 -->
+                    <div class="bg-panel border border-white/10 rounded-2xl p-8 hover:border-accent/50 transition">
+                        <span class="text-4xl text-accent">◈</span>
+
+                        <h3 class="text-2xl font-bold mt-6">
+                            Business Websites
+                        </h3>
+
+                        <p class="text-gray-400 mt-4 leading-relaxed">
+                            Establish a professional online presence with a
+                            website that introduces your company, services,
+                            strengths and contact information.
+                        </p>
+
+                        <ul class="mt-6 space-y-3 text-sm text-gray-300">
+                            <li>✓ Company introduction</li>
+                            <li>✓ Services and solutions</li>
+                            <li>✓ About and contact pages</li>
+                            <li>✓ Mobile-friendly design</li>
+                            <li>✓ Enquiry integration</li>
+                        </ul>
+                    </div>
+
+
+                    <!-- SERVICE 2 -->
+                    <div class="bg-panel border border-white/10 rounded-2xl p-8 hover:border-accent/50 transition">
+                        <span class="text-4xl text-accent">↗</span>
+
+                        <h3 class="text-2xl font-bold mt-6">
+                            Lead Generation Websites
+                        </h3>
+
+                        <p class="text-gray-400 mt-4 leading-relaxed">
+                            Turn website visitors into potential customers
+                            with clear messaging, strategic calls to action
+                            and easy enquiry options.
+                        </p>
+
+                        <ul class="mt-6 space-y-3 text-sm text-gray-300">
+                            <li>✓ Conversion-focused pages</li>
+                            <li>✓ Contact and enquiry forms</li>
+                            <li>✓ WhatsApp integration</li>
+                            <li>✓ Call-to-action sections</li>
+                            <li>✓ Lead enquiry routing</li>
+                        </ul>
+                    </div>
+
+
+                    <!-- SERVICE 3 -->
+                    <div class="bg-panel border border-white/10 rounded-2xl p-8 hover:border-accent/50 transition">
+                        <span class="text-4xl text-accent">▣</span>
+
+                        <h3 class="text-2xl font-bold mt-6">
+                            Consultancy Websites
+                        </h3>
+
+                        <p class="text-gray-400 mt-4 leading-relaxed">
+                            Present your expertise, consulting services,
+                            industry knowledge and business solutions
+                            through a professional digital platform.
+                        </p>
+
+                        <ul class="mt-6 space-y-3 text-sm text-gray-300">
+                            <li>✓ Consulting service pages</li>
+                            <li>✓ Industry-specific information</li>
+                            <li>✓ Client enquiry forms</li>
+                            <li>✓ Case studies and projects</li>
+                            <li>✓ Professional company profile</li>
+                        </ul>
+                    </div>
+
+
+                    <!-- SERVICE 4 -->
+                    <div class="bg-panel border border-white/10 rounded-2xl p-8 hover:border-accent/50 transition">
+                        <span class="text-4xl text-accent">🛒</span>
+
+                        <h3 class="text-2xl font-bold mt-6">
+                            E-commerce Websites
+                        </h3>
+
+                        <p class="text-gray-400 mt-4 leading-relaxed">
+                            Build an online shopping experience where
+                            customers can explore products and place orders.
+                        </p>
+
+                        <ul class="mt-6 space-y-3 text-sm text-gray-300">
+                            <li>✓ Product listings</li>
+                            <li>✓ Shopping cart</li>
+                            <li>✓ Product details</li>
+                            <li>✓ Checkout integration</li>
+                            <li>✓ Order management options</li>
+                        </ul>
+                    </div>
+
+
+                    <!-- SERVICE 5 -->
+                    <div class="bg-panel border border-white/10 rounded-2xl p-8 hover:border-accent/50 transition">
+                        <span class="text-4xl text-accent">▤</span>
+
+                        <h3 class="text-2xl font-bold mt-6">
+                            Landing Pages
+                        </h3>
+
+                        <p class="text-gray-400 mt-4 leading-relaxed">
+                            Focus visitor attention on one specific service,
+                            product, campaign or business offer.
+                        </p>
+
+                        <ul class="mt-6 space-y-3 text-sm text-gray-300">
+                            <li>✓ Campaign-focused layout</li>
+                            <li>✓ Strong headlines</li>
+                            <li>✓ Lead capture forms</li>
+                            <li>✓ WhatsApp and call buttons</li>
+                            <li>✓ Responsive design</li>
+                        </ul>
+                    </div>
+
+
+                    <!-- SERVICE 6 -->
+                    <div class="bg-panel border border-white/10 rounded-2xl p-8 hover:border-accent/50 transition">
+                        <span class="text-4xl text-accent">⌘</span>
+
+                        <h3 class="text-2xl font-bold mt-6">
+                            Custom Web Development
+                        </h3>
+
+                        <p class="text-gray-400 mt-4 leading-relaxed">
+                            Create custom functionality and web solutions
+                            for requirements that go beyond a standard website.
+                        </p>
+
+                        <ul class="mt-6 space-y-3 text-sm text-gray-300">
+                            <li>✓ Custom PHP development</li>
+                            <li>✓ Interactive website features</li>
+                            <li>✓ Database-driven functionality</li>
+                            <li>✓ Custom forms and workflows</li>
+                            <li>✓ Business-specific solutions</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ADDITIONAL SERVICES -->
+        <section class="px-6 py-24">
+            <div class="max-w-7xl mx-auto">
+
+                <p class="text-accent uppercase tracking-widest text-sm font-semibold">
+                    Beyond Development
+                </p>
+
+                <h2 class="text-4xl md:text-5xl font-bold mt-4">
+                    Additional services.
+                </h2>
+
+                <p class="text-gray-400 mt-5 max-w-2xl leading-relaxed">
+                    A website also needs to be hosted, maintained and
+                    improved. I can help with the supporting services
+                    required to keep your online presence running.
+                </p>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
+
+                    <div class="border border-white/10 rounded-xl p-7">
+                        <h3 class="font-bold text-lg">Domain & Hosting Setup</h3>
+                        <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+                            Domain registration guidance, hosting setup,
+                            deployment and website publishing.
+                        </p>
+                    </div>
+
+                    <div class="border border-white/10 rounded-xl p-7">
+                        <h3 class="font-bold text-lg">Business Email Setup</h3>
+                        <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+                            Professional email configuration using
+                            your business domain.
+                        </p>
+                    </div>
+
+                    <div class="border border-white/10 rounded-xl p-7">
+                        <h3 class="font-bold text-lg">Website Maintenance</h3>
+                        <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+                            Content updates, routine checks, troubleshooting
+                            and agreed maintenance support.
+                        </p>
+                    </div>
+
+                    <div class="border border-white/10 rounded-xl p-7">
+                        <h3 class="font-bold text-lg">Website Redesign</h3>
+                        <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+                            Improve an existing website's visual design,
+                            usability and responsive experience.
+                        </p>
+                    </div>
+
+                    <div class="border border-white/10 rounded-xl p-7">
+                        <h3 class="font-bold text-lg">Basic SEO Setup</h3>
+                        <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+                            Page titles, descriptions, semantic structure
+                            and other foundational SEO improvements.
+                        </p>
+                    </div>
+
+                    <div class="border border-white/10 rounded-xl p-7">
+                        <h3 class="font-bold text-lg">Website Performance</h3>
+                        <p class="text-gray-400 text-sm mt-3 leading-relaxed">
+                            Improve image sizes, loading behaviour
+                            and other website performance factors.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- INDUSTRIES -->
+        <section class="px-6 py-24 bg-[#111113]">
+            <div class="max-w-7xl mx-auto">
+
+                <p class="text-accent uppercase tracking-widest text-sm font-semibold">
+                    Who I Work With
+                </p>
+
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 max-w-3xl">
+                    Website solutions for different industries.
+                </h2>
+
+                <p class="text-gray-400 mt-5 max-w-2xl leading-relaxed">
+                    I adapt the website structure and features to the
+                    industry, audience and goals of each business.
+                </p>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mt-12">
+
+                    <div class="bg-panel border border-white/10 p-6 rounded-xl">
+                        <span class="text-2xl">🏢</span>
+                        <h3 class="font-semibold mt-4">Corporate Businesses</h3>
+                    </div>
+
+                    <div class="bg-panel border border-white/10 p-6 rounded-xl">
+                        <span class="text-2xl">❄️</span>
+                        <h3 class="font-semibold mt-4">Cold Storage & Logistics</h3>
+                    </div>
+
+                    <div class="bg-panel border border-white/10 p-6 rounded-xl">
+                        <span class="text-2xl">💼</span>
+                        <h3 class="font-semibold mt-4">Consultants</h3>
+                    </div>
+
+                    <div class="bg-panel border border-white/10 p-6 rounded-xl">
+                        <span class="text-2xl">☕</span>
+                        <h3 class="font-semibold mt-4">Restaurants & Cafes</h3>
+                    </div>
+
+                    <div class="bg-panel border border-white/10 p-6 rounded-xl">
+                        <span class="text-2xl">🎓</span>
+                        <h3 class="font-semibold mt-4">Education</h3>
+                    </div>
+
+                    <div class="bg-panel border border-white/10 p-6 rounded-xl">
+                        <span class="text-2xl">🛍️</span>
+                        <h3 class="font-semibold mt-4">Retail & E-commerce</h3>
+                    </div>
+
+                    <div class="bg-panel border border-white/10 p-6 rounded-xl">
+                        <span class="text-2xl">🏗️</span>
+                        <h3 class="font-semibold mt-4">Construction</h3>
+                    </div>
+
+                    <div class="bg-panel border border-white/10 p-6 rounded-xl">
+                        <span class="text-2xl">🚀</span>
+                        <h3 class="font-semibold mt-4">Startups</h3>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- HOW PROJECT PRICING WORKS -->
+        <section class="px-6 py-24">
+            <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+
+                <div>
+                    <p class="text-accent uppercase tracking-widest text-sm font-semibold">
+                        Project Pricing
+                    </p>
+
+                    <h2 class="text-4xl md:text-5xl font-bold mt-4">
+                        Your requirements determine the solution.
+                    </h2>
+
+                    <p class="text-gray-400 mt-6 leading-relaxed">
+                        Every project is different. The final quotation
+                        depends on the number of pages, functionality,
+                        integrations, design requirements and delivery timeline.
+                    </p>
+
+                    <p class="text-gray-400 mt-5 leading-relaxed">
+                        Before sharing a quotation, I first understand
+                        what you need and recommend a suitable approach.
+                    </p>
+
+                    <a href="contact.html"
+                       class="inline-block mt-8 bg-accent text-black px-7 py-4 rounded-full font-bold hover:bg-lime-300 transition">
+                        Request a Project Quote ↗
+                    </a>
+                </div>
+
+                <div class="bg-panel border border-white/10 rounded-2xl p-8 md:p-10">
+
+                    <h3 class="text-2xl font-bold">What affects the quotation?</h3>
+
+                    <div class="space-y-6 mt-8">
+
+                        <div class="flex gap-4">
+                            <span class="text-accent text-xl">01</span>
+                            <div>
+                                <h4 class="font-semibold">Website Size</h4>
+                                <p class="text-gray-500 text-sm mt-1">
+                                    Number of pages and content requirements.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <span class="text-accent text-xl">02</span>
+                            <div>
+                                <h4 class="font-semibold">Design Complexity</h4>
+                                <p class="text-gray-500 text-sm mt-1">
+                                    Layout, visual elements and animations.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <span class="text-accent text-xl">03</span>
+                            <div>
+                                <h4 class="font-semibold">Required Features</h4>
+                                <p class="text-gray-500 text-sm mt-1">
+                                    Forms, integrations and custom functionality.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <span class="text-accent text-xl">04</span>
+                            <div>
+                                <h4 class="font-semibold">Hosting & Maintenance</h4>
+                                <p class="text-gray-500 text-sm mt-1">
+                                    Hosting, domain and ongoing support requirements.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CTA -->
+        <section class="px-6 pb-24">
+            <div class="max-w-7xl mx-auto bg-accent rounded-3xl p-10 md:p-16 text-black">
+
+                <p class="uppercase tracking-widest text-sm font-bold">
+                    Ready to Start?
+                </p>
+
+                <h2 class="text-4xl md:text-6xl font-extrabold mt-5 max-w-3xl leading-tight">
+                    Let's discuss what your business needs.
+                </h2>
+
+                <p class="mt-6 text-black/70 text-lg max-w-2xl">
+                    Share your idea, requirements and goals.
+                    I'll help you understand the right website solution
+                    for your business.
+                </p>
+
+                <a href="contact.html"
+                   class="inline-block mt-9 bg-black text-white px-8 py-4 rounded-full font-bold hover:bg-gray-800 transition">
+                    Start a Conversation ↗
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/10 px-6 py-10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-6">
+
+            <div>
+                <a href="index.html" class="text-xl font-extrabold">
+                    HARSHAL<span class="text-accent">.</span>
+                </a>
+
+                <p class="text-gray-500 text-sm mt-3">
+                    Freelance Web Developer · Pune, India
+                </p>
+            </div>
+
+            <div class="flex flex-wrap gap-6 text-sm text-gray-400">
+                <a href="index.html" class="hover:text-accent">Home</a>
+                <a href="about.html" class="hover:text-accent">About</a>
+                <a href="projects.html" class="hover:text-accent">Projects</a>
+                <a href="contact.html" class="hover:text-accent">Contact</a>
+            </div>
+
+            <p class="text-gray-600 text-sm">
+                © <span id="year"></span> Harshal Deore. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <!-- WHATSAPP BUTTON -->
+    <a href="https://wa.me/919168043095"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp"
+       class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-lg hover:scale-110 transition z-40">
+        ☎
+    </a>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+    </script>
+
+</body>
+</html>
