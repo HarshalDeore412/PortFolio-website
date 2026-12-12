@@ -1,0 +1,576 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Harshal Deore, freelance web developer in Pune, India. Discuss your website, business, or web development project.">
+  <title>Contact | Harshal Deore - Freelance Web Developer</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: '#09090b',
+            panel: '#18181b',
+            accent: '#a3e635'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+      background-size: 45px 45px;
+    }
+    .form-input {
+      width: 100%;
+      background: #09090b;
+      border: 1px solid #3f3f46;
+      border-radius: 10px;
+      padding: 13px 15px;
+      color: white;
+      outline: none;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .form-input:focus {
+      border-color: #a3e635;
+      box-shadow: 0 0 0 3px rgba(163,230,53,.1);
+    }
+    .form-input::placeholder { color: #71717a; }
+    select.form-input { color-scheme: dark; }
+  </style>
+</head>
+
+<body class="bg-dark text-white font-sans">
+
+  <!-- HEADER -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-dark/90 backdrop-blur-lg border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+
+      <a href="index.html" class="text-2xl font-black tracking-tight">
+        HARSHAL<span class="text-accent">.</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm text-zinc-400">
+        <a href="index.html" class="hover:text-accent transition">Home</a>
+        <a href="about.html" class="hover:text-accent transition">About</a>
+        <a href="services.html" class="hover:text-accent transition">Services</a>
+        <a href="projects.html" class="hover:text-accent transition">Projects</a>
+        <a href="process.html" class="hover:text-accent transition">Process</a>
+        <a href="contact.html" class="text-accent">Contact</a>
+      </nav>
+
+      <a href="#contact-form" class="hidden md:inline-flex bg-accent text-black px-5 py-3 rounded-full font-bold text-sm hover:bg-lime-300 transition">
+        Start a Project ↗
+      </a>
+
+      <button id="menuBtn" class="md:hidden text-white text-2xl" aria-label="Open navigation menu" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-white/10 bg-dark px-6 py-5">
+      <nav class="flex flex-col gap-5 text-sm text-zinc-300">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="process.html">Process</a>
+        <a href="contact.html" class="text-accent">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- HERO -->
+  <section class="relative pt-40 pb-20 px-6 overflow-hidden grid-bg">
+    <div class="absolute w-96 h-96 bg-accent/10 rounded-full blur-[130px] -top-20 right-0"></div>
+
+    <div class="max-w-7xl mx-auto relative">
+      <p class="text-accent uppercase tracking-[.25em] text-xs font-bold mb-6">
+        Get In Touch
+      </p>
+
+      <h1 class="text-5xl md:text-7xl font-black leading-tight max-w-4xl">
+        Have a project<br>
+        in <span class="text-accent">mind?</span>
+      </h1>
+
+      <p class="text-zinc-400 mt-8 max-w-2xl text-lg leading-relaxed">
+        Whether you need a website for your business, a landing page to generate leads,
+        or a custom web solution, let's discuss how we can bring your idea to life.
+      </p>
+
+      <div class="flex flex-wrap gap-3 mt-10">
+        <a href="#contact-form" class="bg-accent text-black px-7 py-4 rounded-full font-bold hover:bg-lime-300 transition">
+          Discuss Your Project ↗
+        </a>
+        <a href="https://wa.me/919168043095" target="_blank" rel="noopener noreferrer" class="border border-white/20 px-7 py-4 rounded-full font-semibold hover:border-accent hover:text-accent transition">
+          WhatsApp Me
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONTACT SECTION -->
+  <section class="py-20 px-6">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-5 gap-12">
+
+      <!-- LEFT CONTACT INFORMATION -->
+      <div class="lg:col-span-2">
+
+        <p class="text-accent text-xs font-bold uppercase tracking-[.2em] mb-4">
+          Contact Information
+        </p>
+
+        <h2 class="text-3xl md:text-4xl font-bold leading-tight">
+          Let's start a<br>conversation.
+        </h2>
+
+        <p class="text-zinc-400 mt-5 leading-relaxed">
+          Tell me a little about your requirements. I'll be happy to understand
+          your project and discuss a suitable approach.
+        </p>
+
+        <div class="space-y-7 mt-12">
+
+          <!-- EMAIL -->
+          <div class="flex gap-5 items-start">
+            <div class="w-12 h-12 shrink-0 bg-panel border border-white/10 rounded-xl flex items-center justify-center text-accent text-xl">
+              ✉
+            </div>
+            <div>
+              <p class="text-zinc-500 text-sm mb-1">Email</p>
+              <a href="mailto:harshaldeore412@gmail.com" class="font-semibold hover:text-accent transition break-all">
+                harshaldeore412@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <!-- WHATSAPP -->
+          <div class="flex gap-5 items-start">
+            <div class="w-12 h-12 shrink-0 bg-panel border border-white/10 rounded-xl flex items-center justify-center text-accent text-xl">
+              ☎
+            </div>
+            <div>
+              <p class="text-zinc-500 text-sm mb-1">WhatsApp / Phone</p>
+              <a href="https://wa.me/919168043095" target="_blank" rel="noopener noreferrer" class="font-semibold hover:text-accent transition">
+                +91 91680 43095
+              </a>
+            </div>
+          </div>
+
+          <!-- LOCATION -->
+          <div class="flex gap-5 items-start">
+            <div class="w-12 h-12 shrink-0 bg-panel border border-white/10 rounded-xl flex items-center justify-center text-accent text-xl">
+              ◎
+            </div>
+            <div>
+              <p class="text-zinc-500 text-sm mb-1">Location</p>
+              <p class="font-semibold">Pune, Maharashtra, India</p>
+            </div>
+          </div>
+
+          <!-- AVAILABILITY -->
+          <div class="flex gap-5 items-start">
+            <div class="w-12 h-12 shrink-0 bg-panel border border-white/10 rounded-xl flex items-center justify-center text-accent text-xl">
+              ↗
+            </div>
+            <div>
+              <p class="text-zinc-500 text-sm mb-1">Working With</p>
+              <p class="font-semibold">Clients in India & Internationally</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- SOCIAL LINKS -->
+        <div class="mt-14 pt-8 border-t border-white/10">
+          <p class="text-sm text-zinc-500 mb-5">Find me online</p>
+
+          <div class="flex flex-wrap gap-3">
+            <a href="https://github.com/HarshalDeore412" target="_blank" rel="noopener noreferrer"
+               class="border border-white/15 rounded-full px-5 py-3 text-sm hover:border-accent hover:text-accent transition">
+              GitHub ↗
+            </a>
+            <a href="https://www.linkedin.com/in/harshal-deore-7a55551bb/" target="_blank" rel="noopener noreferrer"
+               class="border border-white/15 rounded-full px-5 py-3 text-sm hover:border-accent hover:text-accent transition">
+              LinkedIn ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- RIGHT CONTACT FORM -->
+      <div id="contact-form" class="lg:col-span-3 bg-panel border border-white/10 rounded-3xl p-7 md:p-10">
+
+        <div class="mb-9">
+          <p class="text-accent text-xs uppercase tracking-[.2em] font-bold mb-3">
+            Project Enquiry
+          </p>
+          <h2 class="text-3xl font-bold">Tell me about your project.</h2>
+          <p class="text-zinc-400 text-sm mt-3">
+            Fill in the details below to prepare your project enquiry.
+          </p>
+        </div>
+
+        <form id="contactForm" class="space-y-6">
+
+          <div class="grid md:grid-cols-2 gap-5">
+
+            <div>
+              <label for="name" class="block text-sm font-medium mb-2">
+                Full Name <span class="text-accent">*</span>
+              </label>
+              <input type="text" id="name" name="name" class="form-input"
+                     placeholder="Your name" autocomplete="name" required>
+            </div>
+
+            <div>
+              <label for="email" class="block text-sm font-medium mb-2">
+                Email Address <span class="text-accent">*</span>
+              </label>
+              <input type="email" id="email" name="email" class="form-input"
+                     placeholder="you@example.com" autocomplete="email" required>
+            </div>
+
+          </div>
+
+          <div>
+            <label for="business" class="block text-sm font-medium mb-2">
+              Business / Company Name
+            </label>
+            <input type="text" id="business" name="business" class="form-input"
+                   placeholder="Your business name (optional)" autocomplete="organization">
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-5">
+
+            <div>
+              <label for="projectType" class="block text-sm font-medium mb-2">
+                What do you need? <span class="text-accent">*</span>
+              </label>
+              <select id="projectType" name="projectType" class="form-input" required>
+                <option value="">Select project type</option>
+                <option>Business Website</option>
+                <option>Landing Page</option>
+                <option>E-commerce Website</option>
+                <option>Consultancy Website</option>
+                <option>Portfolio Website</option>
+                <option>Custom PHP Development</option>
+                <option>Website Redesign</option>
+                <option>Hosting & Deployment</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="budget" class="block text-sm font-medium mb-2">
+                Estimated Budget
+              </label>
+              <select id="budget" name="budget" class="form-input">
+                <option value="">Select your budget</option>
+                <option>Below ₹5,000</option>
+                <option>₹5,000 – ₹10,000</option>
+                <option>₹10,000 – ₹25,000</option>
+                <option>₹25,000 – ₹50,000</option>
+                <option>₹50,000 – ₹1,00,000</option>
+                <option>Above ₹1,00,000</option>
+                <option>Not decided yet</option>
+              </select>
+            </div>
+
+          </div>
+
+          <div>
+            <label for="timeline" class="block text-sm font-medium mb-2">
+              Expected Project Timeline
+            </label>
+            <select id="timeline" name="timeline" class="form-input">
+              <option value="">Select timeline</option>
+              <option>As soon as possible</option>
+              <option>Within 2 weeks</option>
+              <option>Within 1 month</option>
+              <option>Within 2–3 months</option>
+              <option>Flexible</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message" class="block text-sm font-medium mb-2">
+              Tell me about your project <span class="text-accent">*</span>
+            </label>
+            <textarea id="message" name="message" rows="5" class="form-input resize-y"
+                      placeholder="Describe your business, website requirements, features you need, or any ideas you have..."
+                      required></textarea>
+          </div>
+
+          <button type="submit"
+                  class="w-full bg-accent text-black py-4 rounded-xl font-bold hover:bg-lime-300 transition">
+            Prepare My Enquiry ↗
+          </button>
+
+          <p class="text-xs text-zinc-500 text-center leading-relaxed">
+            This form opens your default email application with your details pre-filled.
+            Your enquiry is not sent automatically.
+          </p>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- QUICK WHATSAPP CTA -->
+  <section class="px-6 pb-24">
+    <div class="max-w-7xl mx-auto bg-accent rounded-3xl p-9 md:p-14 text-black relative overflow-hidden">
+
+      <div class="absolute right-0 top-0 text-[180px] font-black opacity-[.07] leading-none pointer-events-none">
+        ?
+      </div>
+
+      <div class="relative flex flex-col md:flex-row md:items-center justify-between gap-8">
+        <div>
+          <p class="uppercase text-xs font-black tracking-[.2em] mb-4">
+            Prefer a Quick Chat?
+          </p>
+          <h2 class="text-3xl md:text-5xl font-black max-w-2xl leading-tight">
+            Let's talk about your next big idea.
+          </h2>
+          <p class="mt-5 text-black/70 max-w-xl">
+            Send me a message on WhatsApp and let's discuss what you have in mind.
+          </p>
+        </div>
+
+        <a href="https://wa.me/919168043095?text=Hello%20Harshal%2C%20I%20would%20like%20to%20discuss%20a%20website%20project."
+           target="_blank" rel="noopener noreferrer"
+           class="shrink-0 inline-flex justify-center bg-black text-white px-8 py-4 rounded-full font-bold hover:bg-zinc-800 transition">
+          Chat on WhatsApp ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FAQ -->
+  <section class="py-20 px-6 border-t border-white/10">
+    <div class="max-w-4xl mx-auto">
+
+      <div class="text-center mb-14">
+        <p class="text-accent text-xs uppercase tracking-[.2em] font-bold mb-4">
+          FAQs
+        </p>
+        <h2 class="text-3xl md:text-4xl font-black">
+          Common Questions
+        </h2>
+        <p class="text-zinc-400 mt-4">
+          A few things you might want to know before getting started.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+
+        <details class="group bg-panel border border-white/10 rounded-xl p-6">
+          <summary class="cursor-pointer font-semibold flex justify-between items-center gap-4">
+            What information should I share before starting?
+            <span class="text-accent text-xl group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="text-zinc-400 text-sm leading-relaxed mt-4">
+            Share your business details, website goals, required pages, preferred features,
+            reference websites, and expected timeline. If you are unsure, we can discuss
+            your requirements together.
+          </p>
+        </details>
+
+        <details class="group bg-panel border border-white/10 rounded-xl p-6">
+          <summary class="cursor-pointer font-semibold flex justify-between items-center gap-4">
+            Can you build a website based on my requirements?
+            <span class="text-accent text-xl group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="text-zinc-400 text-sm leading-relaxed mt-4">
+            Yes. The website scope and features can be planned around your business goals,
+            target audience, and functional requirements.
+          </p>
+        </details>
+
+        <details class="group bg-panel border border-white/10 rounded-xl p-6">
+          <summary class="cursor-pointer font-semibold flex justify-between items-center gap-4">
+            Do you provide hosting and domain setup?
+            <span class="text-accent text-xl group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="text-zinc-400 text-sm leading-relaxed mt-4">
+            I can help with domain configuration, hosting setup, deployment, and basic
+            website launch requirements. Third-party hosting and domain charges are separate
+            unless included in the agreed project scope.
+          </p>
+        </details>
+
+        <details class="group bg-panel border border-white/10 rounded-xl p-6">
+          <summary class="cursor-pointer font-semibold flex justify-between items-center gap-4">
+            How much does a website cost?
+            <span class="text-accent text-xl group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="text-zinc-400 text-sm leading-relaxed mt-4">
+            Pricing depends on the number of pages, design requirements, functionality,
+            integrations, and project complexity. Contact me with your requirements for
+            a project-specific quotation.
+          </p>
+        </details>
+
+        <details class="group bg-panel border border-white/10 rounded-xl p-6">
+          <summary class="cursor-pointer font-semibold flex justify-between items-center gap-4">
+            Do you work with clients outside India?
+            <span class="text-accent text-xl group-open:rotate-45 transition">+</span>
+          </summary>
+          <p class="text-zinc-400 text-sm leading-relaxed mt-4">
+            Yes. Project discussions can be conducted online, and I am open to working
+            with clients internationally.
+          </p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 pt-14 pb-8 px-6">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="grid md:grid-cols-3 gap-10 pb-12">
+
+        <div>
+          <a href="index.html" class="text-2xl font-black">
+            HARSHAL<span class="text-accent">.</span>
+          </a>
+          <p class="text-zinc-500 text-sm mt-5 max-w-sm leading-relaxed">
+            Freelance web developer focused on building practical, modern,
+            and user-friendly websites for businesses and individuals.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-bold mb-5">Quick Links</h3>
+          <div class="grid grid-cols-2 gap-3 text-sm text-zinc-500">
+            <a href="index.html" class="hover:text-accent">Home</a>
+            <a href="about.html" class="hover:text-accent">About</a>
+            <a href="services.html" class="hover:text-accent">Services</a>
+            <a href="projects.html" class="hover:text-accent">Projects</a>
+            <a href="process.html" class="hover:text-accent">Process</a>
+            <a href="contact.html" class="hover:text-accent">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-bold mb-5">Get In Touch</h3>
+          <a href="mailto:harshaldeore412@gmail.com" class="block text-sm text-zinc-500 hover:text-accent mb-3 break-all">
+            harshaldeore412@gmail.com
+          </a>
+          <a href="https://wa.me/919168043095" target="_blank" rel="noopener noreferrer" class="block text-sm text-zinc-500 hover:text-accent">
+            +91 91680 43095
+          </a>
+          <p class="text-sm text-zinc-500 mt-3">Pune, Maharashtra, India</p>
+        </div>
+
+      </div>
+
+      <div class="border-t border-white/10 pt-7 flex flex-col md:flex-row justify-between gap-4 text-xs text-zinc-600">
+        <p>© <span id="year"></span> Harshal Deore. All rights reserved.</p>
+        <p>Designed & Developed by Harshal Deore.</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/919168043095"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Contact Harshal on WhatsApp"
+     class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-accent text-black flex items-center justify-center text-2xl shadow-lg hover:scale-110 transition">
+    ☎
+  </a>
+
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // Mobile navigation
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    menuBtn.addEventListener('click', () => {
+      const isOpening = mobileMenu.classList.contains('hidden');
+
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(isOpening));
+      menuBtn.textContent = isOpening ? '✕' : '☰';
+      menuBtn.setAttribute(
+        'aria-label',
+        isOpening ? 'Close navigation menu' : 'Open navigation menu'
+      );
+    });
+
+    // Close mobile menu after selecting a link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuBtn.textContent = '☰';
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.setAttribute('aria-label', 'Open navigation menu');
+      });
+    });
+
+    // Dynamic copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Contact form: prepare an email draft
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      if (!this.reportValidity()) return;
+
+      const data = new FormData(this);
+
+      const subject = encodeURIComponent(
+        'New Website Project Enquiry - ' + data.get('name')
+      );
+
+      const body = encodeURIComponent(
+        `Name: ${data.get('name')}
+Email: ${data.get('email')}
+Business: ${data.get('business') || 'Not provided'}
+Project Type: ${data.get('projectType')}
+Budget: ${data.get('budget') || 'Not specified'}
+Timeline: ${data.get('timeline') || 'Not specified'}
+
+Project Details:
+${data.get('message')}`
+      );
+
+      window.location.href =
+        `mailto:harshaldeore412@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+
+</body>
+</html>
